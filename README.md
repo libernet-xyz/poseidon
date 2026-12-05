@@ -13,17 +13,17 @@ Note that this crate uses version 1 of the permutation. For version 2 see the
 
 The implementation is generic and works on any prime field.
 
-Configurations for the BLS12-381, Goldilocks, KoalaBear,
+Configurations for the BLS12-381, BN254, Goldilocks, KoalaBear,
 [BlueSky](https://crates.io/crates/starkom-bluesky), and
 [Schraderbrau](https://crates.io/crates/starkom-schraderbrau) prime fields are provided. The
-BLS12-381, BlueSky, and Schraderbrau configurations support T=3, T=4, and T=5; the Goldilocks
+BLS12-381, BN254, BlueSky, and Schraderbrau configurations support T=3, T=4, and T=5; the Goldilocks
 configurations support T=12, T=16, and T=20; the KoalaBear configurations support T=24, T=32, and
 T=40.
 
 > [!NOTE]
 > All predefined configurations are gated behind feature flags to avoid including all constants in
-> all builds. The currently defined feature flags are `bls12_381`, `goldilocks`, `koalabear`,
-> `bluesky`, and `schraderbrau`, all disabled by default.
+> all builds. The currently defined feature flags are `bls12_381`, `bn254`, `goldilocks`,
+> `koalabear`, `bluesky`, and `schraderbrau`, all disabled by default.
 
 ## Usage
 

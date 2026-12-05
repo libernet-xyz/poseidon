@@ -15,6 +15,9 @@ pub mod bls12_381;
 #[cfg(feature = "bluesky")]
 pub mod bluesky;
 
+#[cfg(feature = "bn254")]
+pub mod bn254;
+
 #[cfg(feature = "cipher")]
 pub use cipher::*;
 
@@ -34,6 +37,9 @@ pub use bls12_381::*;
 
 #[cfg(feature = "bluesky")]
 pub use bluesky::*;
+
+#[cfg(feature = "bn254")]
+pub use bn254::*;
 
 #[cfg(feature = "goldilocks")]
 pub use goldilocks::*;
