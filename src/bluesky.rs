@@ -1108,7 +1108,7 @@ mod tests {
                     from_const(11),
                     from_const(12),
                     from_const(13),
-                    from_const(14)
+                    from_const(14),
                 ]
             ),
             [
@@ -1126,7 +1126,7 @@ mod tests {
                     from_const(11),
                     from_const(12),
                     from_const(13),
-                    from_const(14)
+                    from_const(14),
                 ]
             ),
             parse_scalar("0x6a7023d52f7f5354ef44f9f3e53360a1f14d521f46a62b0c0892a55cab610219")
