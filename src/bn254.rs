@@ -272,9 +272,9 @@ mod tests {
                 from_const(2),
             ]),
             [
-                parse_scalar("0x7b68dcd80fa751ee8f2d76043bfd92c685601c79189393fc76e03c5214eed32b"),
-                parse_scalar("0x0fbcb5720b463bf7e2ccabf373e77d2c10d27e6549f34cfa33eb2d06ea8b900a"),
-                parse_scalar("0x26e03abfcc62da0101516b07aede8bc676a10c47299a57bedc6d9fe80484f3da"),
+                parse_scalar("0x1c1e457a6ef28389aa023b17aa23a8bd43abdb381d28b59e62dba7cde8321155"),
+                parse_scalar("0x01d23eabcf873cf73fb12b28cb99bc88f27e7fc4ef7076bd18462d4efc907340"),
+                parse_scalar("0x179e2b28b7cffb8b989f97aa8391baec323adad97de4e6f57bee6a76408b5f87"),
             ]
         );
     }
@@ -289,10 +289,10 @@ mod tests {
                 from_const(3),
             ]),
             [
-                parse_scalar("0x12dde8a4c46760e349670d241e36ca7abacc991233039f8deaf6c58ce2230ef6"),
-                parse_scalar("0x61e95d9456e9223b4d7926dabae10009da2b6fb9134ade8405f6ef1424e66aa1"),
-                parse_scalar("0x2fcce25ab9efb3e26276f3b3aff1e02cdf82df48ce8d3eadbff900cfe015775b"),
-                parse_scalar("0x2580707d57a8c1c0cad368e8d5705ffd96f269d66e1cd6f1433f93a3c66d9bf8"),
+                parse_scalar("0x0e7732d89e6939c0ff03d5e58dab6302f3230e269dc5b968f725df34ab36d732"),
+                parse_scalar("0x07b0b86b41ec7fdfe6c17ee6ccdddce4e47e748e493e542f9a435b0dde022a0d"),
+                parse_scalar("0x04362e50fcc8be421898d47ace20eab18b0a6efab0e12ade49f2df609fec4209"),
+                parse_scalar("0x1a779bd9781d3a8354eae5ed74e7fa44fa0e458e45a1407524bddf3b9f2bf2d7"),
             ]
         );
     }
@@ -308,11 +308,11 @@ mod tests {
                 from_const(4),
             ]),
             [
-                parse_scalar("0x14bbfce637c6a0038f076b56a2ac76bc3f6363a3cef7f1d97acaf94a14ef724d"),
-                parse_scalar("0x68abac631a3a117f229d137ffe2bf14d6673495aa3ca484864a713b3b6349369"),
-                parse_scalar("0x4a49e726e6c3d0848378d6897b8f67f23ce2ef949ed0ca4a1df255925f8e4bb7"),
-                parse_scalar("0x521164b1b6acd0b5fe257d580014ff766ae51b2ed3e2c400c9e748ec864a9dd0"),
-                parse_scalar("0x0273a96bdf343289e82b28464897a8a5e3bb02a1ce52fd36ed32862315ccd71b"),
+                parse_scalar("0x01017f2de88b0fd4df3eb0f31e9e045aa7697372c0be80aa863de7145bc6b345"),
+                parse_scalar("0x1843d38d21f7ef0ae84b8b9009053d7cb54999de1f54c79db0b021ba272a6749"),
+                parse_scalar("0x1857a3363933c88cd11b8d61a8463b648b5afe56254f48a3c320f91eca52bf82"),
+                parse_scalar("0x0ba9743ae4636bfa21e496afe441148c806e2cb972318faa78cc3ad9784a3f0c"),
+                parse_scalar("0x179dc6d9c37a4cf8b5d0fd81f7d4c32962c39e0d809970bd680f92ec9f556428"),
             ]
         );
     }
@@ -326,9 +326,9 @@ mod tests {
                 from_const(2),
             ]),
             [
-                parse_scalar("0x5611c141645d7f46d4ca24d427645397b3a62cea62ec3c4377fbeb5ccbf1a9fc"),
-                parse_scalar("0x2e37066e101aa3029b13c3b4388d45c7c9ad3d82a693041bb9c1610596f9aec5"),
-                parse_scalar("0x2355c6243bc14311531ecec111b3c6026d7d409bc44cba95a52cf4e502cfaa46"),
+                parse_scalar("0x001cb486b0620c454d340a05aa140614d0b962e48697098e8223f6e906c1beb9"),
+                parse_scalar("0x2cafcfe0fd3a1f234421a7f30b17be13fd04a80a20c122424f6bb6675a9fd011"),
+                parse_scalar("0x191f89029545afc4250d64b99b1a7d2201145fc2425372f372414e0f4f270355"),
             ]
         );
     }
@@ -343,10 +343,10 @@ mod tests {
                 from_const(3),
             ]),
             [
-                parse_scalar("0x4097228e1f413388e3e8e1e1bdc24ceba0b2e76c6b5319a083a18e6f2560c121"),
-                parse_scalar("0x1ce165adfeafe428e54214dda603b52f17baa234a07c158515dace64307316b6"),
-                parse_scalar("0x604b93462d442faff52bde3816434037f909b61342df6ce78b8eae9dac3b2cd9"),
-                parse_scalar("0x7cf85c11e1f3f8ff9b595497177df9a5e838e4a75b2b4b0a36eced4b2c035668"),
+                parse_scalar("0x2c379262273695e3f990d636a85ade9c6a86bfd78d1cc812402b846883c9cedd"),
+                parse_scalar("0x0ad6c722fcf022b71ee018d361a162a86f5ef9cf81ffefacf81c7f5a339d4ab8"),
+                parse_scalar("0x2b5d56c5bcaf2869bea4ee859eecf229688f18e6e74b8465cc6c263bf09ee633"),
+                parse_scalar("0x0678ede3a706851f4d03b48130ed8fa83d99b38a82dd95b565ae22478d24d581"),
             ]
         );
     }
@@ -362,11 +362,11 @@ mod tests {
                 from_const(4),
             ]),
             [
-                parse_scalar("0x59c6fe3393d949a7139ac549872852f835cacbed2c489b2250cb62ef9717794a"),
-                parse_scalar("0x4ea98a60f99c8f07bb51c2141b17cf34a8eedc031c50fde1243b5a50794ffd48"),
-                parse_scalar("0x157015c462c3bd4c5c23b800946416f18bc1dbe261f0eeed123682f5485b334d"),
-                parse_scalar("0x39314066e246f5dce5e9f725de3796de9021b0d6fa6eb8f2ef61186c6cc71964"),
-                parse_scalar("0x6b07dba17c91f324b4457790bd47ba2d346a1ce72bcd2c03a01d9a7118943d9e"),
+                parse_scalar("0x22497dd6143bfcbff374bed9406c5a678a6514194e6b26205361b3041f0c7e5d"),
+                parse_scalar("0x232ac3eca4a8f5e68abf9e3cd96a9867a1a52f5a2b978bd6525e572631ff2bcc"),
+                parse_scalar("0x175680e9da78ce53a9a2018a35bd38651df0a9a7b9321c128e103847544df3a5"),
+                parse_scalar("0x04765d7e303f43147de7d3fc32a461c414673c29a21cccda951d0e603a363759"),
+                parse_scalar("0x0ed42612a2592d78f2ac1d8c2b8694687e707eed706a200c8b8924ae0b49f128"),
             ]
         );
     }
@@ -376,15 +376,15 @@ mod tests {
         assert_eq!(
             hash_t3_x5(DST, [from_const(0), from_const(1)]),
             [
-                parse_scalar("0x724a77c875aef0b5b62a82825b7c38e751501d5653c208937fe60b866257aa48"),
-                parse_scalar("0x71f55280c85b4fd6aff2a6d458e6cc64f7d9ccc57664abd3b5065e5890add59d"),
+                parse_scalar("0x253c6d6ad6c188b7a5bfa5c39af96c410fdc12a076cb680870c2d9e7d4787f50"),
+                parse_scalar("0x2af2ed1c9b2652bd81834197d0cee2fffa753302ebecf13c7984da368b272389"),
             ]
         );
         assert_eq!(
             hash_t3_x5(from_const(2), [from_const(0), from_const(1)]),
             [
-                parse_scalar("0x7b68dcd80fa751ee8f2d76043bfd92c685601c79189393fc76e03c5214eed32b"),
-                parse_scalar("0x0fbcb5720b463bf7e2ccabf373e77d2c10d27e6549f34cfa33eb2d06ea8b900a"),
+                parse_scalar("0x1c1e457a6ef28389aa023b17aa23a8bd43abdb381d28b59e62dba7cde8321155"),
+                parse_scalar("0x01d23eabcf873cf73fb12b28cb99bc88f27e7fc4ef7076bd18462d4efc907340"),
             ]
         );
     }
@@ -394,17 +394,17 @@ mod tests {
         assert_eq!(
             hash_t4_x5(DST, [from_const(0), from_const(1), from_const(2)]),
             [
-                parse_scalar("0x4b57f51155a5cc7d3ca33bcca134e300bc026559e97d360b075d6d31ec3eeaaa"),
-                parse_scalar("0x0a9e4699fae07ccaad2b88ddca21d2340d10182fb0f9943d7dfb8059415c8bfe"),
-                parse_scalar("0x4df52ac5ae83ce74babb6003bd6e0ada0781342837fe856b90b58ffdbd0d522e"),
+                parse_scalar("0x1e9488a2e6c651a72103a84419a8e6807a56f539ddf5487be947e1f93553810a"),
+                parse_scalar("0x230313958511062c1db4ebffee687b4b94a34c83203e147ee3b8a4e30b1e02b6"),
+                parse_scalar("0x0be5e361e4b3a6308c349d9306faa6df066de022b25bb4076ba3d717bfcf251e"),
             ]
         );
         assert_eq!(
             hash_t4_x5(from_const(3), [from_const(0), from_const(1), from_const(2)]),
             [
-                parse_scalar("0x12dde8a4c46760e349670d241e36ca7abacc991233039f8deaf6c58ce2230ef6"),
-                parse_scalar("0x61e95d9456e9223b4d7926dabae10009da2b6fb9134ade8405f6ef1424e66aa1"),
-                parse_scalar("0x2fcce25ab9efb3e26276f3b3aff1e02cdf82df48ce8d3eadbff900cfe015775b"),
+                parse_scalar("0x0e7732d89e6939c0ff03d5e58dab6302f3230e269dc5b968f725df34ab36d732"),
+                parse_scalar("0x07b0b86b41ec7fdfe6c17ee6ccdddce4e47e748e493e542f9a435b0dde022a0d"),
+                parse_scalar("0x04362e50fcc8be421898d47ace20eab18b0a6efab0e12ade49f2df609fec4209"),
             ]
         );
     }
@@ -417,10 +417,10 @@ mod tests {
                 [from_const(0), from_const(1), from_const(2), from_const(3)]
             ),
             [
-                parse_scalar("0x056b239e3ecf02ee3ccdd8ef3d9fb0589a8823edc36b41cbe4cc915a410348d4"),
-                parse_scalar("0x1187361736f4c47b7d760945a7d5d6abba5bea3e0722c195b8842e6aa2791017"),
-                parse_scalar("0x1b91702ab5c3ef67d15a474346c4d34f889752d49c8bb46cf755a958a6c2e653"),
-                parse_scalar("0x6ce5efe89630273c76e30055c7921b2558a03ef6d40677268002aef305045e15"),
+                parse_scalar("0x2d16c790856c4d21c10b94a3899f608553a56b9efe839661b2b212daf79913a3"),
+                parse_scalar("0x097269dd58a5eacd51b27c2dd4f9799c9bc22b23dba09439d281702d6138b040"),
+                parse_scalar("0x0087a7c6716778bde921695f758f07a5183071215592ca4ff4b190321713b24c"),
+                parse_scalar("0x2ec6331e2cccd833afe07eb421244bbca02c7797976ba071c637223a6cdbcdef"),
             ]
         );
         assert_eq!(
@@ -429,10 +429,10 @@ mod tests {
                 [from_const(0), from_const(1), from_const(2), from_const(3)]
             ),
             [
-                parse_scalar("0x14bbfce637c6a0038f076b56a2ac76bc3f6363a3cef7f1d97acaf94a14ef724d"),
-                parse_scalar("0x68abac631a3a117f229d137ffe2bf14d6673495aa3ca484864a713b3b6349369"),
-                parse_scalar("0x4a49e726e6c3d0848378d6897b8f67f23ce2ef949ed0ca4a1df255925f8e4bb7"),
-                parse_scalar("0x521164b1b6acd0b5fe257d580014ff766ae51b2ed3e2c400c9e748ec864a9dd0"),
+                parse_scalar("0x01017f2de88b0fd4df3eb0f31e9e045aa7697372c0be80aa863de7145bc6b345"),
+                parse_scalar("0x1843d38d21f7ef0ae84b8b9009053d7cb54999de1f54c79db0b021ba272a6749"),
+                parse_scalar("0x1857a3363933c88cd11b8d61a8463b648b5afe56254f48a3c320f91eca52bf82"),
+                parse_scalar("0x0ba9743ae4636bfa21e496afe441148c806e2cb972318faa78cc3ad9784a3f0c"),
             ]
         );
     }
@@ -442,24 +442,24 @@ mod tests {
         assert_eq!(
             hash_t3_x5(DST, [from_const(42)]),
             [
-                parse_scalar("0x73952c443e4710be4a4c01e20046008b477f0d6fef5d87409cdebc4cdff3490c"),
-                parse_scalar("0x05bf595cdacac4f9eba8679b69dcde4eeeca6db242005bf6b923fde28ea88a46"),
+                parse_scalar("0x2cc1239288ac9dac7d62929d89679e90975f421e4b1b607045db2d313efde016"),
+                parse_scalar("0x1d3a7b820935043ddb7747abec8d0db0dc4eee62dae90ce4ebb4c34e590edd4f"),
             ]
         );
         assert_eq!(
             hash_t3_x5_0(DST, [from_const(42)]),
-            parse_scalar("0x73952c443e4710be4a4c01e20046008b477f0d6fef5d87409cdebc4cdff3490c")
+            parse_scalar("0x2cc1239288ac9dac7d62929d89679e90975f421e4b1b607045db2d313efde016")
         );
         assert_eq!(
             hash_t3_x5(from_const(42), [from_const(42)]),
             [
-                parse_scalar("0x53226144fdb06d3cbc52dd62aa32e9660271fb9060e7c0f26850ac218acbd574"),
-                parse_scalar("0x5e5238ba369f11eb934c53c5440d096759b2442537cabc34cc3c59f89d056c97"),
+                parse_scalar("0x02393241c631f817a6de9acdbfd6486625c5e6f5458514f0fcccbb5b55347f73"),
+                parse_scalar("0x2982f5de4cd67bb187c820078433733465d2ba8ab70f850e4b7d9d3e4b754fdc"),
             ]
         );
         assert_eq!(
             hash_t3_x5_0(from_const(42), [from_const(42)]),
-            parse_scalar("0x53226144fdb06d3cbc52dd62aa32e9660271fb9060e7c0f26850ac218acbd574")
+            parse_scalar("0x02393241c631f817a6de9acdbfd6486625c5e6f5458514f0fcccbb5b55347f73")
         );
     }
 
@@ -468,13 +468,13 @@ mod tests {
         assert_eq!(
             hash_t3_x5(DST, [from_const(1), from_const(2)]),
             [
-                parse_scalar("0x28935bd3eba75f7b2d4f62babbd4e907b1ffcc28f73d1cae33654441a8a84023"),
-                parse_scalar("0x339d0e485d8fdfb8c3391182d457fa3e73f043f566af1463ab05e57045122519"),
+                parse_scalar("0x246ffac802a7a62c0929a81c25c5f3e7034c393055cd4c6c32971dcf3bc3fbf8"),
+                parse_scalar("0x22402c3ff667b1ade54c3ab13adba8534108ce023377e4a814c026a70119e06a"),
             ]
         );
         assert_eq!(
             hash_t3_x5_0(DST, [from_const(1), from_const(2)]),
-            parse_scalar("0x28935bd3eba75f7b2d4f62babbd4e907b1ffcc28f73d1cae33654441a8a84023")
+            parse_scalar("0x246ffac802a7a62c0929a81c25c5f3e7034c393055cd4c6c32971dcf3bc3fbf8")
         );
     }
 
@@ -483,13 +483,13 @@ mod tests {
         assert_eq!(
             hash_t3_x5(DST, [from_const(3), from_const(4), from_const(5)]),
             [
-                parse_scalar("0x2bfc323795d99f44817eaa143a7db00103ff1eae1bd67ee3ab3f5a1006c7695d"),
-                parse_scalar("0x5e7468521c84b23259b813d193017a2b3c7813ce82e94ce4cc74a8c527db0923"),
+                parse_scalar("0x1989e3d41c59e819621ed1144017f90b7f36e65ec7c62a79af22b5b18e0b3772"),
+                parse_scalar("0x1728a3aa811f53dcc2c36c05071d5575112d73f4df01155ff2fe2eabef1eb88b"),
             ]
         );
         assert_eq!(
             hash_t3_x5_0(DST, [from_const(3), from_const(4), from_const(5)]),
-            parse_scalar("0x2bfc323795d99f44817eaa143a7db00103ff1eae1bd67ee3ab3f5a1006c7695d")
+            parse_scalar("0x1989e3d41c59e819621ed1144017f90b7f36e65ec7c62a79af22b5b18e0b3772")
         );
     }
 
@@ -501,8 +501,8 @@ mod tests {
                 [from_const(6), from_const(7), from_const(8), from_const(9)]
             ),
             [
-                parse_scalar("0x06ea9f66eddb8f036b0d6201dcf6a8c610b8aca9371e2bfc7fbd1deb1e5bb158"),
-                parse_scalar("0x0bc4c477fdeee23bf2f139b12c2ea927d145f298e6204255cbad8461af9150c6"),
+                parse_scalar("0x2d26df6ef6dd315638c0fc3099d08add330b52ebddc97a47b360c15495b03b82"),
+                parse_scalar("0x041bcbacc591898ef40dbb49ef18085e99fa5b1356a38cd08b87dd4ee824b6ba"),
             ]
         );
         assert_eq!(
@@ -510,7 +510,7 @@ mod tests {
                 DST,
                 [from_const(6), from_const(7), from_const(8), from_const(9)]
             ),
-            parse_scalar("0x06ea9f66eddb8f036b0d6201dcf6a8c610b8aca9371e2bfc7fbd1deb1e5bb158")
+            parse_scalar("0x2d26df6ef6dd315638c0fc3099d08add330b52ebddc97a47b360c15495b03b82")
         );
     }
 
@@ -528,8 +528,8 @@ mod tests {
                 ]
             ),
             [
-                parse_scalar("0x05ae2c9b2bdbb5a64d4e838bd96b0b4c2366fc6d3cee4309793e01dfd2a589d1"),
-                parse_scalar("0x67de663ef4d5db733c68cae13b6bb28aa97d0fc904dccdfa80f4c9fae36f51d0"),
+                parse_scalar("0x13a7b842420a0590e08af20f78ae7ea56597075ae93ad9e3d59f7b3f82f36d50"),
+                parse_scalar("0x1f7d57719680166ddece7409a426810035e0966f54587a00335a66424f80e499"),
             ]
         );
         assert_eq!(
@@ -543,7 +543,7 @@ mod tests {
                     from_const(14),
                 ]
             ),
-            parse_scalar("0x05ae2c9b2bdbb5a64d4e838bd96b0b4c2366fc6d3cee4309793e01dfd2a589d1")
+            parse_scalar("0x13a7b842420a0590e08af20f78ae7ea56597075ae93ad9e3d59f7b3f82f36d50")
         );
     }
 
@@ -552,26 +552,26 @@ mod tests {
         assert_eq!(
             hash_t4_x5(DST, [from_const(42)]),
             [
-                parse_scalar("0x2fdb574b84cca8f2c657ea588d8812bafbba305b7a9933728753de0fcf104c40"),
-                parse_scalar("0x732f901b286e0f3575ab52e19494406c38f3db3e06169143f4c0369b3ba58ed9"),
-                parse_scalar("0x24c8327a61a3bd811e04b11107609bd91b8916ab5cf53fe927edaa27a9e8d5da"),
+                parse_scalar("0x2215532cce6b98f1fb04df74e8103ea8c45aab454d829005904d91c7de799daf"),
+                parse_scalar("0x21223bcbdacaec5a66d1e07f799705db14fde89b602d8381872897404135c2de"),
+                parse_scalar("0x04d12942cc889b7f31fd5413e4cdb402a8ba005c94858394889b812c0173ea71"),
             ]
         );
         assert_eq!(
             hash_t4_x5_0(DST, [from_const(42)]),
-            parse_scalar("0x2fdb574b84cca8f2c657ea588d8812bafbba305b7a9933728753de0fcf104c40")
+            parse_scalar("0x2215532cce6b98f1fb04df74e8103ea8c45aab454d829005904d91c7de799daf")
         );
         assert_eq!(
             hash_t4_x5(from_const(42), [from_const(42)]),
             [
-                parse_scalar("0x0b9c010a47a76f4ee4179c898c90e0397e233230dc87ec82bbeef64784ddb3f8"),
-                parse_scalar("0x7f24e07dc0c152c1fcaee1812a77efbc14b3759ed5e0d5344fba0cc0db45db51"),
-                parse_scalar("0x2791ee068bd81a0b2a9118983f5136a2d5fe9e1c8dde686b358ccb8b102b2e49"),
+                parse_scalar("0x264f8818dfc5d0fcf0953ff9c2f85c65667decf468e630b6a2422a50b959d2d5"),
+                parse_scalar("0x2023b9133cadf80ea50b48a200ef6b80ecb97b5f2fc5e8fd39b210f024324341"),
+                parse_scalar("0x2e675f3829546974c3a545c6af1b1ddf0a5df1ff744a9b1ce4aa3c992da30d6d"),
             ]
         );
         assert_eq!(
             hash_t4_x5_0(from_const(42), [from_const(42)]),
-            parse_scalar("0x0b9c010a47a76f4ee4179c898c90e0397e233230dc87ec82bbeef64784ddb3f8")
+            parse_scalar("0x264f8818dfc5d0fcf0953ff9c2f85c65667decf468e630b6a2422a50b959d2d5")
         );
     }
 
@@ -580,14 +580,14 @@ mod tests {
         assert_eq!(
             hash_t4_x5(DST, [from_const(1), from_const(2)]),
             [
-                parse_scalar("0x33eaaa53f69ea75566e04bcb9318f965d5e74b68663bb4a09adfeeae27c752f4"),
-                parse_scalar("0x292ad2994473be89dbfec5185888d85924bfa0f64b3be556609bbde3bad4360c"),
-                parse_scalar("0x3f972105e69fcceafe6ce580dab417c50a34316d2de43d73a79f861ef55ca87a"),
+                parse_scalar("0x1252b4fbcee5c9c4fffe170c7e7081ed57482e4140db48f40ea42a7677ebad80"),
+                parse_scalar("0x22e5129f7d44ecf618ffc74dac523fa727f88b0c3ec1c8a9ffc043e93980bb84"),
+                parse_scalar("0x12798c76f13c06a418a638c4cdc764ac337054cb360fd93a6aeeefe9d812bcc3"),
             ]
         );
         assert_eq!(
             hash_t4_x5_0(DST, [from_const(1), from_const(2)]),
-            parse_scalar("0x33eaaa53f69ea75566e04bcb9318f965d5e74b68663bb4a09adfeeae27c752f4")
+            parse_scalar("0x1252b4fbcee5c9c4fffe170c7e7081ed57482e4140db48f40ea42a7677ebad80")
         );
     }
 
@@ -596,14 +596,14 @@ mod tests {
         assert_eq!(
             hash_t4_x5(DST, [from_const(3), from_const(4), from_const(5)]),
             [
-                parse_scalar("0x5220b264d93b85d22b4eb5a19c53ebfd08e1702e00dc76de14603165663006ea"),
-                parse_scalar("0x664ca128f4f6f225f282a671b522c267389f30f01d858757a1f029941510d8ec"),
-                parse_scalar("0x38ef442cd0ce47da5e7fdd912edfc2a95a36409b142fd0f94545267af135bcfa"),
+                parse_scalar("0x1cabed05a1a8c08c90dfe2dc3bccb30e3fb4b61c368d07ab2f7401dfc3b7ed92"),
+                parse_scalar("0x087519b6bcc5af3263f296f86104686cf4855f67e279cbae057f9523c6692cc5"),
+                parse_scalar("0x243055cfbb17781c151932c098983c4c7b2a6916ad4c1f1972a196614032368c"),
             ]
         );
         assert_eq!(
             hash_t4_x5_0(DST, [from_const(3), from_const(4), from_const(5)]),
-            parse_scalar("0x5220b264d93b85d22b4eb5a19c53ebfd08e1702e00dc76de14603165663006ea")
+            parse_scalar("0x1cabed05a1a8c08c90dfe2dc3bccb30e3fb4b61c368d07ab2f7401dfc3b7ed92")
         );
     }
 
@@ -615,9 +615,9 @@ mod tests {
                 [from_const(6), from_const(7), from_const(8), from_const(9)]
             ),
             [
-                parse_scalar("0x6cef40d837aeb6183356cf40d9818bc0ee109c557b17bffd80ab2905e4e2292f"),
-                parse_scalar("0x688cf6e7f2aba6c399bc3253ce3827f7a003f8170fe679cbcc2b37e9ba65211e"),
-                parse_scalar("0x1d14218c5f5ae32b4fc20b250b52ad8ec96a77627a6c103c8ecf3919290d6239"),
+                parse_scalar("0x0ee1b2629d854018cb902de1340731a250642de0f56a9f5280fd6b1a14baa833"),
+                parse_scalar("0x0d74473e3a86c4af7e6dc70929d58025695677c44c0b6af6bba38de341912baa"),
+                parse_scalar("0x025c790c7ec458cd8f811a8524cacad3e075488c397927f2a9fde9d290da77cc"),
             ]
         );
         assert_eq!(
@@ -625,7 +625,7 @@ mod tests {
                 DST,
                 [from_const(6), from_const(7), from_const(8), from_const(9)]
             ),
-            parse_scalar("0x6cef40d837aeb6183356cf40d9818bc0ee109c557b17bffd80ab2905e4e2292f")
+            parse_scalar("0x0ee1b2629d854018cb902de1340731a250642de0f56a9f5280fd6b1a14baa833")
         );
     }
 
@@ -643,9 +643,9 @@ mod tests {
                 ]
             ),
             [
-                parse_scalar("0x22c96d13097aa3b4782f9d2580dc2295378f87c85aaed5f47ee3f8b036faf8ee"),
-                parse_scalar("0x0bb3130cba6d1aa9cd4ac577dd503905305ce7ccc08d04ec15d9a9700eb747a1"),
-                parse_scalar("0x1cc1f59d0c8b31f60c5b10478b28db466bdcdefda0e8da296d96d5529177d621"),
+                parse_scalar("0x048a4c8423ee779bbb08568c915690f79b480129c5a2766291656a8fdbe2193f"),
+                parse_scalar("0x02903660d94dbe6c9b9adc6288659ae02a0eae47d93f65830d21eb71563a8a2e"),
+                parse_scalar("0x22c94f0ed348c10d564c39e1c1a6d13b651b0c6dd09ce61f851810cbe99437b8"),
             ]
         );
         assert_eq!(
@@ -659,7 +659,7 @@ mod tests {
                     from_const(14),
                 ]
             ),
-            parse_scalar("0x22c96d13097aa3b4782f9d2580dc2295378f87c85aaed5f47ee3f8b036faf8ee")
+            parse_scalar("0x048a4c8423ee779bbb08568c915690f79b480129c5a2766291656a8fdbe2193f")
         );
     }
 
@@ -668,28 +668,28 @@ mod tests {
         assert_eq!(
             hash_t5_x5(DST, [from_const(42)]),
             [
-                parse_scalar("0x0e486c122818cc4c0b973b71f5c255506efd9b3554fbcdad85e9ff465591510f"),
-                parse_scalar("0x349e93755d1ab6dbe9c40fbadbdc2eca80339bcc0a002dcc6bb5b2b902a6b27f"),
-                parse_scalar("0x34b4582aa590ef778b3e778cad2338ae69484eb0f5a0b38f62d21ab1552018b0"),
-                parse_scalar("0x608b34493001fcb8e18efd5282972b327e7fa46911212f84e225ee3973354763"),
+                parse_scalar("0x0f3382dc55cf805eb4bd077a71c4d392cd3bacf019b86f02e15ab4e72cd71efa"),
+                parse_scalar("0x0b9eb59d0a596f1ecc56da3992f009455ab4afe2ba95ef253760c503de8570e8"),
+                parse_scalar("0x0e1fbd101aea3b39b1c84518418bc225e92046233749690ceadd8df76596b169"),
+                parse_scalar("0x0b2a4c99746f120c8f6709af8a40cab68f4fb96a72eb494590fd36852edc7c03"),
             ]
         );
         assert_eq!(
             hash_t5_x5_0(DST, [from_const(42)]),
-            parse_scalar("0x0e486c122818cc4c0b973b71f5c255506efd9b3554fbcdad85e9ff465591510f")
+            parse_scalar("0x0f3382dc55cf805eb4bd077a71c4d392cd3bacf019b86f02e15ab4e72cd71efa")
         );
         assert_eq!(
             hash_t5_x5(from_const(42), [from_const(42)]),
             [
-                parse_scalar("0x3d19fd45d8700e6f6a4337c6c3c7e417c0fb1d8f91c22f9a7daccbb05d574213"),
-                parse_scalar("0x760fe93c659f66e88e01d159bc50c25cf8f68cda382789eceabfda06d8e54ead"),
-                parse_scalar("0x625884fee662eec4c147a13b9ef6ebea187783b33719f2ead163acdbfc1cc921"),
-                parse_scalar("0x1ea495d9f36e5a98dda75f19d602510b40d89da10704b87a67340572e9584380"),
+                parse_scalar("0x165559d8c70f438c111251e88cf5e48a32eae4923c36e5cbe0c46048f8978e10"),
+                parse_scalar("0x29d8d5bd111b1bab87fcc4603b8139af4391072869c033870fef8775578cb356"),
+                parse_scalar("0x262c17b4e8b249f938ca9acbe01aa30ab8b74e1505b1acc74acefa2c5e27940b"),
+                parse_scalar("0x2e7ddbaef4c1a494cd8df5880f55dfb4faec7f01dabfc2a8241fb33370661560"),
             ]
         );
         assert_eq!(
             hash_t5_x5_0(from_const(42), [from_const(42)]),
-            parse_scalar("0x3d19fd45d8700e6f6a4337c6c3c7e417c0fb1d8f91c22f9a7daccbb05d574213")
+            parse_scalar("0x165559d8c70f438c111251e88cf5e48a32eae4923c36e5cbe0c46048f8978e10")
         );
     }
 
@@ -698,15 +698,15 @@ mod tests {
         assert_eq!(
             hash_t5_x5(DST, [from_const(1), from_const(2)]),
             [
-                parse_scalar("0x164cc0a2efa358c7babb9a9f7c0268d0a8ded7439fd1a3c55595298bedcc9179"),
-                parse_scalar("0x23707f67039f69e3d63086a13d1254674b13fe59301faa4c9f3efeb4b9ef8f18"),
-                parse_scalar("0x3fad85404e5bc8510f9847b1a61a2ca9c38f280c8155330c352d66f7282684d5"),
-                parse_scalar("0x73b9c75f3c4b3070be35f14b8f611d8e78697fad14330aee0d01bd1ccf1a8717"),
+                parse_scalar("0x276ca67f52c64732e46332a7fd3e6e4957bdf2be495f30cb6c8c0a2d98dac352"),
+                parse_scalar("0x1496b8c9d39d1921fe135b5c73464d0857321a9e7f44090279deb848e562a6f7"),
+                parse_scalar("0x1f69f747e43e28f43578a7741c9f02283c2d7b2d74ef6a6ba102ff9580d51f8e"),
+                parse_scalar("0x1f0d7809c5a8d8421f50b66ddd744d3f2d135d279d7c69be8fe093ef758cbb25"),
             ]
         );
         assert_eq!(
             hash_t5_x5_0(DST, [from_const(1), from_const(2)]),
-            parse_scalar("0x164cc0a2efa358c7babb9a9f7c0268d0a8ded7439fd1a3c55595298bedcc9179")
+            parse_scalar("0x276ca67f52c64732e46332a7fd3e6e4957bdf2be495f30cb6c8c0a2d98dac352")
         );
     }
 
@@ -715,15 +715,15 @@ mod tests {
         assert_eq!(
             hash_t5_x5(DST, [from_const(3), from_const(4), from_const(5)]),
             [
-                parse_scalar("0x52f946d086fe00334329736601e67c55c36f2762ce802023e28ca82d9a61f350"),
-                parse_scalar("0x12971f1e2f2cd1f8d73605bdfb6a19ee4d7ebca4b65673ed1a904b98a6a68e56"),
-                parse_scalar("0x57a0b338d530e8b021a82c92b0f8682634e23948a7d6327278ebc6c173bd97cd"),
-                parse_scalar("0x4bca6252c6127d62844cf0b67c6a44f9aaf19696a6b1cd9397d2a11ac03a631e"),
+                parse_scalar("0x179ea66c9ab8146bfacd1d63371824c3c56f2500a26ffc3e0850c0abf183cd32"),
+                parse_scalar("0x26d38593707016018a89acb3457f5a814cca6c3e208fe62402982661eca4292e"),
+                parse_scalar("0x07a5c5f2161ee697cda000a20ca437d9c9ddcd10cd8fac3dbd94323b460dc39f"),
+                parse_scalar("0x246eb1c9b18494fbb0f5d22a40094027ab2eb7596f138743c4792641ea853d64"),
             ]
         );
         assert_eq!(
             hash_t5_x5_0(DST, [from_const(3), from_const(4), from_const(5)]),
-            parse_scalar("0x52f946d086fe00334329736601e67c55c36f2762ce802023e28ca82d9a61f350")
+            parse_scalar("0x179ea66c9ab8146bfacd1d63371824c3c56f2500a26ffc3e0850c0abf183cd32")
         );
     }
 
@@ -735,10 +735,10 @@ mod tests {
                 [from_const(6), from_const(7), from_const(8), from_const(9)]
             ),
             [
-                parse_scalar("0x336919de514cf8cef1730217cff9851b74bec5cf77bf76ab54e8fb9679964532"),
-                parse_scalar("0x0bbdf8b51fc8718bb66a1c8138299204f190f28ba0ca2b40f250ec628626d753"),
-                parse_scalar("0x64c9e9e9df4a14862c6ec70d09b4e380fc9d7554f6e715a715bb731f3a7c5b2c"),
-                parse_scalar("0x51c865415c3a958ae4b6bac6a53f2782a080466b4a890973ee97b7b854d4c0d1"),
+                parse_scalar("0x1b688f249b822f0c598cd960ac7e864ac77f261db052ad7322c92f9f6645e17d"),
+                parse_scalar("0x153686c595b896c348e60dba51c298332b7bbcc35cf285a62d02428cda142bac"),
+                parse_scalar("0x16eba49c6c289b065fdcea749d2f89f10a8402ab7c991e57842f0dd604acc792"),
+                parse_scalar("0x11009827a70e754dd3eea416acf5d20a163b75084e565087abe51d2ad92de899"),
             ]
         );
         assert_eq!(
@@ -746,7 +746,7 @@ mod tests {
                 DST,
                 [from_const(6), from_const(7), from_const(8), from_const(9)]
             ),
-            parse_scalar("0x336919de514cf8cef1730217cff9851b74bec5cf77bf76ab54e8fb9679964532")
+            parse_scalar("0x1b688f249b822f0c598cd960ac7e864ac77f261db052ad7322c92f9f6645e17d")
         );
     }
 
@@ -764,10 +764,10 @@ mod tests {
                 ]
             ),
             [
-                parse_scalar("0x3c5d07725e5921970556d0184fcbbdbc69be1e71df6d262b98d4d560c35ef1a8"),
-                parse_scalar("0x1d6ac33542035df08c624616fa4796d50a7b4e820d4e6250a101d0dc68e96aa4"),
-                parse_scalar("0x50f67920b6ba331244353eb4b843ec88f47f34f6664174186a6b1a92a849c0f4"),
-                parse_scalar("0x02a81c2d222f324952673ac311ac09a53a5f648199e878d45522c1c0a53f1a2e"),
+                parse_scalar("0x2d33b0c88ea4052fedbd81bff798f04b82fcb5668bacffa1064173aee1e1b7f5"),
+                parse_scalar("0x21d9909423b7a266b73c00bdd21c0bbc43c2d3e98be7e3d43ce2613e60b569d0"),
+                parse_scalar("0x11850500dd9c99f098c32c612617e0cb4923969cbebe574c03fe414d07953c86"),
+                parse_scalar("0x2083138b58226b79c123748248aec7abe5d241bbf575d625539e22be908c4d69"),
             ]
         );
         assert_eq!(
@@ -781,7 +781,7 @@ mod tests {
                     from_const(14)
                 ]
             ),
-            parse_scalar("0x3c5d07725e5921970556d0184fcbbdbc69be1e71df6d262b98d4d560c35ef1a8")
+            parse_scalar("0x2d33b0c88ea4052fedbd81bff798f04b82fcb5668bacffa1064173aee1e1b7f5")
         );
     }
 
@@ -790,24 +790,24 @@ mod tests {
         assert_eq!(
             hash_t3_x7(DST, [from_const(42)]),
             [
-                parse_scalar("0x75b1910abd7a1e73af69b7df7ea51f0931f5bbc93a107f4f2fc697e538194530"),
-                parse_scalar("0x0ab52d5e45ad51cd68cdaa6ecd35b3b90a2157aea4abbf76567240d12e3e8c96"),
+                parse_scalar("0x301dda5423baa882e1328994814e700cfcba6c02c0b20c2ac6265c7ca28afcff"),
+                parse_scalar("0x200907bb3a653e3eb0af831aeb6ae7ad27a3107808c14cabbfc8fb7fce685815"),
             ]
         );
         assert_eq!(
             hash_t3_x7_0(DST, [from_const(42)]),
-            parse_scalar("0x75b1910abd7a1e73af69b7df7ea51f0931f5bbc93a107f4f2fc697e538194530")
+            parse_scalar("0x301dda5423baa882e1328994814e700cfcba6c02c0b20c2ac6265c7ca28afcff")
         );
         assert_eq!(
             hash_t3_x7(from_const(42), [from_const(42)]),
             [
-                parse_scalar("0x7eda0a50b971a9493a23f2d01085208dc976fc2a0b993c20e79c0021eefac3de"),
-                parse_scalar("0x329ec7365aa82c5e20e93515326b7140eb8f883c85780add3f213e0f6b8a9922"),
+                parse_scalar("0x15da0664de3917e0e4b0196c48f3108ce177806d40bfbc84958e408324f58e55"),
+                parse_scalar("0x103621f76e4e6f3d5911918ddf63e8ec3619a27fe59a7b1a0ba49951d06c43c5"),
             ]
         );
         assert_eq!(
             hash_t3_x7_0(from_const(42), [from_const(42)]),
-            parse_scalar("0x7eda0a50b971a9493a23f2d01085208dc976fc2a0b993c20e79c0021eefac3de")
+            parse_scalar("0x15da0664de3917e0e4b0196c48f3108ce177806d40bfbc84958e408324f58e55")
         );
     }
 
@@ -816,13 +816,13 @@ mod tests {
         assert_eq!(
             hash_t3_x7(DST, [from_const(1), from_const(2)]),
             [
-                parse_scalar("0x422f37f348169469a9a57fe967406acc1636810293b96502125812d26e79bb4f"),
-                parse_scalar("0x57a053438650e448bb35a89d4f0237f1735b5d7fa7de51f621d37d7b51386659"),
+                parse_scalar("0x1f178743a7a2945632206469aa1328b3514c90a8d63237f150f747ea76a808ef"),
+                parse_scalar("0x0179252c2f5d402dbbbb180892b933449bca5ab67357b005bfc597121ebc8cc7"),
             ]
         );
         assert_eq!(
             hash_t3_x7_0(DST, [from_const(1), from_const(2)]),
-            parse_scalar("0x422f37f348169469a9a57fe967406acc1636810293b96502125812d26e79bb4f")
+            parse_scalar("0x1f178743a7a2945632206469aa1328b3514c90a8d63237f150f747ea76a808ef")
         );
     }
 
@@ -831,13 +831,13 @@ mod tests {
         assert_eq!(
             hash_t3_x7(DST, [from_const(3), from_const(4), from_const(5)]),
             [
-                parse_scalar("0x13faaa6dc7917d4dd5b23033727aedaa3e2d0f919f6040e0ec9d1595de56489c"),
-                parse_scalar("0x1d6f7eb68a54d805b6847a6fccfd72b67b1efc6c2b1e93d32fce3d73fdd273c6"),
+                parse_scalar("0x0db933187dc4aee6250d1f34e1ae876ec8e12a989fbdda89b6a211129fafb40d"),
+                parse_scalar("0x143b9b1689cb4335f3d8ab67b06b662e394e7fa2eaf967e10a348efd5ab05956"),
             ]
         );
         assert_eq!(
             hash_t3_x7_0(DST, [from_const(3), from_const(4), from_const(5)]),
-            parse_scalar("0x13faaa6dc7917d4dd5b23033727aedaa3e2d0f919f6040e0ec9d1595de56489c")
+            parse_scalar("0x0db933187dc4aee6250d1f34e1ae876ec8e12a989fbdda89b6a211129fafb40d")
         );
     }
 
@@ -849,8 +849,8 @@ mod tests {
                 [from_const(6), from_const(7), from_const(8), from_const(9)]
             ),
             [
-                parse_scalar("0x62e50b8ce4e31c73a161072942d933d687511e446adb30fbaf8d525e5733a7e2"),
-                parse_scalar("0x180b1f97b25dfd36649c85aef730b4e9b4ce4909293da83146a0afd0a9493107"),
+                parse_scalar("0x3038f9e5ba47cf12a188d90e73fef9454256031dee6b58fb5e22f6b1b384f54d"),
+                parse_scalar("0x2e5ec444a5d188d871e8444d2992ff725556d0110b63d02ef7c687dee62e6c8f"),
             ]
         );
         assert_eq!(
@@ -858,7 +858,7 @@ mod tests {
                 DST,
                 [from_const(6), from_const(7), from_const(8), from_const(9)]
             ),
-            parse_scalar("0x62e50b8ce4e31c73a161072942d933d687511e446adb30fbaf8d525e5733a7e2")
+            parse_scalar("0x3038f9e5ba47cf12a188d90e73fef9454256031dee6b58fb5e22f6b1b384f54d")
         );
     }
 
@@ -876,8 +876,8 @@ mod tests {
                 ]
             ),
             [
-                parse_scalar("0x177641ae0fc00e89c2e644e2b21ebf6772e6a167ec484033b812409f9f2440b9"),
-                parse_scalar("0x1f720f9bcd75185ba6eb345fce80506ab0a04b8dc988c7dd9a812d8bac872c5d"),
+                parse_scalar("0x2893021fd798bdb72681d2636f5f19a4cb617f6e7df139ac7df2ba1432407949"),
+                parse_scalar("0x10fcf70933e34a4522ed926d5d56043dc3a7ada998fca5aedc915ef717bdedfd"),
             ]
         );
         assert_eq!(
@@ -891,7 +891,7 @@ mod tests {
                     from_const(14),
                 ]
             ),
-            parse_scalar("0x177641ae0fc00e89c2e644e2b21ebf6772e6a167ec484033b812409f9f2440b9")
+            parse_scalar("0x2893021fd798bdb72681d2636f5f19a4cb617f6e7df139ac7df2ba1432407949")
         );
     }
 
@@ -900,26 +900,26 @@ mod tests {
         assert_eq!(
             hash_t4_x7(DST, [from_const(42)]),
             [
-                parse_scalar("0x28a5c0eef936e9a46a3a05a423a501ebe43285eac92283a20551c632a350794e"),
-                parse_scalar("0x7c9caece93bb19dba88c9785166abfda6220dd8cba64879b5b632303a09fe285"),
-                parse_scalar("0x66766abbdcfa22fe7d76238bd5f25cc3cf6343d5ef58c534adcd2f944329ded4"),
+                parse_scalar("0x0088258342360c08a8c4d9717f66bcf581ed26bad3fa289448ecd940a3b9e5b0"),
+                parse_scalar("0x023a1dde304193324b953b5425085ea4682cab46306b453d5cc0868775a8d820"),
+                parse_scalar("0x0c0b44a43f58e09f7e189584d7063250f5fbf6a5afd00d44a06b1871fa4e969b"),
             ]
         );
         assert_eq!(
             hash_t4_x7_0(DST, [from_const(42)]),
-            parse_scalar("0x28a5c0eef936e9a46a3a05a423a501ebe43285eac92283a20551c632a350794e")
+            parse_scalar("0x0088258342360c08a8c4d9717f66bcf581ed26bad3fa289448ecd940a3b9e5b0")
         );
         assert_eq!(
             hash_t4_x7(from_const(42), [from_const(42)]),
             [
-                parse_scalar("0x679f695458327adbe7f65672c5e9a5d5789b084caf4d44d0e2eb59bb06d78a4b"),
-                parse_scalar("0x3b9cc54a0c0d038569341455653010d0287d1fd5bfe67fdf1651fb1394e741f8"),
-                parse_scalar("0x3af2b3ad7dd951179652b2ad9956297cef072719d13db55647432a8c200ad912"),
+                parse_scalar("0x0306e2462a4e74a65587ecb9dd491ea2deeeb04eb88837fdec6319c780146c3d"),
+                parse_scalar("0x01a7b1a423cfeee14677354fe7aeee3968b0cceeffa849aa5189500342d9f81c"),
+                parse_scalar("0x0625720205e1b45a13fbdb856cc7fbbc50a2a72ab4af5ad8d9295a80ab39fc2d"),
             ]
         );
         assert_eq!(
             hash_t4_x7_0(from_const(42), [from_const(42)]),
-            parse_scalar("0x679f695458327adbe7f65672c5e9a5d5789b084caf4d44d0e2eb59bb06d78a4b")
+            parse_scalar("0x0306e2462a4e74a65587ecb9dd491ea2deeeb04eb88837fdec6319c780146c3d")
         );
     }
 
@@ -928,14 +928,14 @@ mod tests {
         assert_eq!(
             hash_t4_x7(DST, [from_const(1), from_const(2)]),
             [
-                parse_scalar("0x5bb6e2129558f8bb34826b061deac28e7f765d1a2f47e5377d5eb20a6dc4ca24"),
-                parse_scalar("0x520fb0ce2e9e1d2447c0e86d1f4b82c81dab8851f0f933732c6f2ac6ef66a93d"),
-                parse_scalar("0x02f554b6a6daff7d919f73c16f9dadc1ea513114c2a17b7b078593a911c69607"),
+                parse_scalar("0x1ff435e0302bf7d1fd0774a18c5b4d9a7af0d8b7f341fc7e69aa8372369e9039"),
+                parse_scalar("0x2918ea5aeccc985a95e088fdf1b9ff47c3567cf26c9ee9fd5e5169fecae8ea12"),
+                parse_scalar("0x0b267086ccf5199ea7e77bc6571aeab32373418702194adf8ccdf58a2a460809"),
             ]
         );
         assert_eq!(
             hash_t4_x7_0(DST, [from_const(1), from_const(2)]),
-            parse_scalar("0x5bb6e2129558f8bb34826b061deac28e7f765d1a2f47e5377d5eb20a6dc4ca24")
+            parse_scalar("0x1ff435e0302bf7d1fd0774a18c5b4d9a7af0d8b7f341fc7e69aa8372369e9039")
         );
     }
 
@@ -944,14 +944,14 @@ mod tests {
         assert_eq!(
             hash_t4_x7(DST, [from_const(3), from_const(4), from_const(5)]),
             [
-                parse_scalar("0x365d0b1f5572264c158e3189094d07ceae3326a76f18380f6729ab15baeff89d"),
-                parse_scalar("0x3084fad030cfbbd5062bd88f42b905466ce6aa81ec201484e83ee63dac5deb54"),
-                parse_scalar("0x1677a86d4483fca40bd5be110487a5aa4f1bee89b5e7b114ff5ec4faa7b9e444"),
+                parse_scalar("0x21276853be84c747ade9e7f4866baa98f9b8c6a66c4a9309a8fb26e2bedd361d"),
+                parse_scalar("0x0dff18c9104a63c13bff41b2b01b47fa9b346919efb4daf6060ca96e35c5c5ab"),
+                parse_scalar("0x1a323cff51803decda97ac790f966920cb95165e460bc3b7c097912548ee8a6d"),
             ]
         );
         assert_eq!(
             hash_t4_x7_0(DST, [from_const(3), from_const(4), from_const(5)]),
-            parse_scalar("0x365d0b1f5572264c158e3189094d07ceae3326a76f18380f6729ab15baeff89d")
+            parse_scalar("0x21276853be84c747ade9e7f4866baa98f9b8c6a66c4a9309a8fb26e2bedd361d")
         );
     }
 
@@ -963,9 +963,9 @@ mod tests {
                 [from_const(6), from_const(7), from_const(8), from_const(9)]
             ),
             [
-                parse_scalar("0x4b82ab04777c9320fb871b3f38222f0616d790fad2a65106b8625e65f6048124"),
-                parse_scalar("0x08022ee46e6c1222c8233f378511f7e5d33a2e37548eb1cf5718f6ca9d0c5eb0"),
-                parse_scalar("0x767169dec8ada8b1967fb2ac30ebdcf5e90faafec03f5e61ecd9ab6d355294ac"),
+                parse_scalar("0x0a2e0b6410af19d7b4e4faea251e2802b0a9b378b2b1770364721471e4e8e7e1"),
+                parse_scalar("0x275caca9fd14494fab9e3db29185b9f0a558a0ca7cdfef960946b32a30fb6db3"),
+                parse_scalar("0x0c293f08fe34ad54c395ca48d81e0703d73e1ad8d7b8034201befe6eb8c4ecce"),
             ]
         );
         assert_eq!(
@@ -973,7 +973,7 @@ mod tests {
                 DST,
                 [from_const(6), from_const(7), from_const(8), from_const(9)]
             ),
-            parse_scalar("0x4b82ab04777c9320fb871b3f38222f0616d790fad2a65106b8625e65f6048124")
+            parse_scalar("0x0a2e0b6410af19d7b4e4faea251e2802b0a9b378b2b1770364721471e4e8e7e1")
         );
     }
 
@@ -991,9 +991,9 @@ mod tests {
                 ]
             ),
             [
-                parse_scalar("0x2710fc391ee93437eebfe7cf2c31ca91a71b208b7861bcb3a6eeba007d09bcc8"),
-                parse_scalar("0x41ae1b0a3e66dfe8fbedcb764d02d9bf7b9119a6df386cff0ecde6c691fc0ff3"),
-                parse_scalar("0x436d549c2c48f2ccdb5a6943ee7e4b61c6cbb35c831137186c590b6cda0ac1c7"),
+                parse_scalar("0x0955b93bc48c3e3f7f28e4d33a4ff74ae7ae393f087b60c07b6ccabb9ddd8dbe"),
+                parse_scalar("0x239ffbbe176b8f6097f6e7860be5c4b4532ead1d5b05bc2347470ad765b6106f"),
+                parse_scalar("0x02e5d5701b0b5d194d1cf6281f733ed438711f4e3007b8b53ebb4d8df1ec9858"),
             ]
         );
         assert_eq!(
@@ -1007,7 +1007,7 @@ mod tests {
                     from_const(14),
                 ]
             ),
-            parse_scalar("0x2710fc391ee93437eebfe7cf2c31ca91a71b208b7861bcb3a6eeba007d09bcc8")
+            parse_scalar("0x0955b93bc48c3e3f7f28e4d33a4ff74ae7ae393f087b60c07b6ccabb9ddd8dbe")
         );
     }
 
@@ -1016,28 +1016,28 @@ mod tests {
         assert_eq!(
             hash_t5_x7(DST, [from_const(42)]),
             [
-                parse_scalar("0x13be82b0c4195ce8f080d3cd6554355af2ab3b16fb45aa41722989ea38362e41"),
-                parse_scalar("0x26595ed9fd3ec85523f7471f326ff62d92c6779c4eea94201044f55978fc32bc"),
-                parse_scalar("0x7794dbc5edbc9dea0634f7c80555d50f4f4c63512e2e7f005725dc4502fd7dd7"),
-                parse_scalar("0x68c000a14a3d49d52f24516e7948facca6edbf5db8e9f03fe43f1686b0092194"),
+                parse_scalar("0x1932043a791de9b3046b896ddcb2b322f8a3b536e81ef74832bb8c1c647e9ac6"),
+                parse_scalar("0x16339d0e31dd7c3a288ed56db274eb910e70b420697a48bb287875b50e0b1500"),
+                parse_scalar("0x25a1fe143804f3083ef417de3e0a19a4d492f4cbbc7e3cdd6b06eabdd6b29255"),
+                parse_scalar("0x0fc2789a82124b040fe991604a2589eae85294cfa8d7280b93204985317e2dc6"),
             ]
         );
         assert_eq!(
             hash_t5_x7_0(DST, [from_const(42)]),
-            parse_scalar("0x13be82b0c4195ce8f080d3cd6554355af2ab3b16fb45aa41722989ea38362e41")
+            parse_scalar("0x1932043a791de9b3046b896ddcb2b322f8a3b536e81ef74832bb8c1c647e9ac6")
         );
         assert_eq!(
             hash_t5_x7(from_const(42), [from_const(42)]),
             [
-                parse_scalar("0x5894614368ee3dc03d7dee4c040f1e71003edae1a315eea51ca236061a59bea7"),
-                parse_scalar("0x749353c2ecbcf995e2f3f10f453c422338b6fb2201c92e2d4990f3221698fad5"),
-                parse_scalar("0x37e7d885bbd118b0116e6737195d83a6be099da76453e074f46af188725d21eb"),
-                parse_scalar("0x7d6e5f3ea0d95197986a1c869174f3cc91d1e5d026b6e4182bb4f1c5f743f276"),
+                parse_scalar("0x19bb9f8ebd865987b445b95c310e34b99d5302d589e0e45989ab066150a33cb2"),
+                parse_scalar("0x0ca6f328442989cdf71fb66a60462dfb69b3cf7cfa1162ab371b272af3537e0d"),
+                parse_scalar("0x17da5b7673b476da8b3230fdc2d9846109c0abe7ad0e6a6b3c268d1018a5e8ca"),
+                parse_scalar("0x12d8f66880bf2f6424759a66e106a4fe18ef340269dbe40a8159d8e3d33b8dd7"),
             ]
         );
         assert_eq!(
             hash_t5_x7_0(from_const(42), [from_const(42)]),
-            parse_scalar("0x5894614368ee3dc03d7dee4c040f1e71003edae1a315eea51ca236061a59bea7")
+            parse_scalar("0x19bb9f8ebd865987b445b95c310e34b99d5302d589e0e45989ab066150a33cb2")
         );
     }
 
@@ -1046,15 +1046,15 @@ mod tests {
         assert_eq!(
             hash_t5_x7(DST, [from_const(1), from_const(2)]),
             [
-                parse_scalar("0x02f636930dee060a7655088784179b61d3e4a0689ba762e423dceac5cdb2966f"),
-                parse_scalar("0x235c3c3ae13232255fb2f4ed25ff0be91f19867adb8dc2107cdaa1b813af062d"),
-                parse_scalar("0x22301ed5490d33441c1bc06776a85bf35359fe3ffd00ee41ee9e1d5655bb5e86"),
-                parse_scalar("0x6dfa5cd85ccfe4bf2bc304cb32b6e2f199c567d3a3824df724899ebc1fdb0bb2"),
+                parse_scalar("0x1a735b77f8fdf82d545fb49ef33cb59eeceb41ffc9e4805db4e44dac1a03b805"),
+                parse_scalar("0x13f7b597e86f24bde11af6d7e1d1e82bb170818c62fdd4185e90e72ed0f99c9b"),
+                parse_scalar("0x0b1aada72737e76cbc0d71ff407de52ce9118cff9b6ad8e063036fefa2df7c2c"),
+                parse_scalar("0x1a7e693824c9d1376e53656383de1a9e74c7987b60dd315cc6b7b41e0f614b14"),
             ]
         );
         assert_eq!(
             hash_t5_x7_0(DST, [from_const(1), from_const(2)]),
-            parse_scalar("0x02f636930dee060a7655088784179b61d3e4a0689ba762e423dceac5cdb2966f")
+            parse_scalar("0x1a735b77f8fdf82d545fb49ef33cb59eeceb41ffc9e4805db4e44dac1a03b805")
         );
     }
 
@@ -1063,15 +1063,15 @@ mod tests {
         assert_eq!(
             hash_t5_x7(DST, [from_const(3), from_const(4), from_const(5)]),
             [
-                parse_scalar("0x373f2f169f9882cfd34ac6e7824304d63935f76242232983ca93cc950d9c368d"),
-                parse_scalar("0x3b310c1bf1daeea900c137ea3187c89832ceb4e45822b5f784cf9da1ab71bb1d"),
-                parse_scalar("0x16299b2143770880b6d62d4d8167493c3b869550140ce56f62c5ffeac4d8b613"),
-                parse_scalar("0x3301bec857bdc123776f8173877a69fcc81c9e04199ad03751b451de4f7d1e39"),
+                parse_scalar("0x274c01cbe43863cf151685b51117747080c3b223ed3846be638be3d90ce7e099"),
+                parse_scalar("0x0b486b1b462f708ed054fe1fea593ddd0f460da6b49c15b10a620fb45094dfad"),
+                parse_scalar("0x0caf1bcc8bcd98af11bf6270cacdeb42d8734e3dd26dd5cad7a43a5998f4c416"),
+                parse_scalar("0x1bc3bf152183b049ba053c6badce677784df594f5fe94ed6ddf98c42ae81e1aa"),
             ]
         );
         assert_eq!(
             hash_t5_x7_0(DST, [from_const(3), from_const(4), from_const(5)]),
-            parse_scalar("0x373f2f169f9882cfd34ac6e7824304d63935f76242232983ca93cc950d9c368d")
+            parse_scalar("0x274c01cbe43863cf151685b51117747080c3b223ed3846be638be3d90ce7e099")
         );
     }
 
@@ -1083,10 +1083,10 @@ mod tests {
                 [from_const(6), from_const(7), from_const(8), from_const(9)]
             ),
             [
-                parse_scalar("0x7a8f6faa9462faaa5989486518e1152478b8c7c661fc4e9e8d2fa131ae99336f"),
-                parse_scalar("0x39537c31a80f71df1aa34ea5849d36b683978a9dba26a91700dd6108f4e06d05"),
-                parse_scalar("0x13db31dba34a17e92078bb6a0f5d24bbf3fa12a60aa3987b010c16c4f1d02c11"),
-                parse_scalar("0x424092ae3cebcf2794f70383210239d26f4787b47ff3f2f9088149ff346017d3"),
+                parse_scalar("0x2524eb8f645cd2411aad25d97ca693960bc85a20056a6bf27a6412deafecc4b5"),
+                parse_scalar("0x2858a722085c3019028c4a645b1778fcce47510d8c8b5d7453a2d3071e434d4f"),
+                parse_scalar("0x163ab9923addc5eaf0cf6f1a0db866f139a8d13e174b193d3b1892d278a29519"),
+                parse_scalar("0x26a41b868a58ace4a29b2a78b8ed2ed9f7b1aa1a0be32b7104448248fc747ddb"),
             ]
         );
         assert_eq!(
@@ -1094,7 +1094,7 @@ mod tests {
                 DST,
                 [from_const(6), from_const(7), from_const(8), from_const(9)]
             ),
-            parse_scalar("0x7a8f6faa9462faaa5989486518e1152478b8c7c661fc4e9e8d2fa131ae99336f")
+            parse_scalar("0x2524eb8f645cd2411aad25d97ca693960bc85a20056a6bf27a6412deafecc4b5")
         );
     }
 
@@ -1112,10 +1112,10 @@ mod tests {
                 ]
             ),
             [
-                parse_scalar("0x6a7023d52f7f5354ef44f9f3e53360a1f14d521f46a62b0c0892a55cab610219"),
-                parse_scalar("0x17bc7387c5225be2da04d08f5a84faa745307526db756aa96f57167bd16deff2"),
-                parse_scalar("0x0bb38fdf2db79491b469ca436a9b437ba766dd4372b2f8bb4ecbdc46a18c201f"),
-                parse_scalar("0x139283c550177a878715f7a1fe907e2495b750428869a7b642a3984e39aadd2a"),
+                parse_scalar("0x13a21b0747d3f7e54873c8ed440f8c1f590c4771d394d249653965476111c3d0"),
+                parse_scalar("0x1e297f3563719e44f479070a4791be6b425d004cd992d07a2b3d5ad8302156d5"),
+                parse_scalar("0x281619904f28b4c82e2dc62d11155d6772907df75ed9efb321671aa808a2be0b"),
+                parse_scalar("0x1535f13da639305b4224b7943be31dc2bf34a0783028d326a46511ebb3ef4b8d"),
             ]
         );
         assert_eq!(
@@ -1129,7 +1129,7 @@ mod tests {
                     from_const(14),
                 ]
             ),
-            parse_scalar("0x6a7023d52f7f5354ef44f9f3e53360a1f14d521f46a62b0c0892a55cab610219")
+            parse_scalar("0x13a21b0747d3f7e54873c8ed440f8c1f590c4771d394d249653965476111c3d0")
         );
     }
 }
